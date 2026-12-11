@@ -44,6 +44,7 @@ interface OsmElement {
 type OsmFetcher = (url: string, options: { headers: Record<string, string>; signal: AbortSignal }) => Promise<{
   ok: boolean;
   status?: number;
+  headers?: { get: (name: string) => string | null };
   json: () => Promise<unknown>;
 }>;
 
@@ -152,13 +153,16 @@ export async function syncOsmApartments(
       : `["building"~"^(${area.buildings})$"]`;
     const postcodeFilter = (area.postcodeFormat === 'none' || area.allowMissingPostcode) ? '' : '["addr:postcode"]';
     const query = `[out:json][timeout:25];way${buildingFilter}["addr:housenumber"]["addr:street"]${postcodeFilter}(${area.bbox});out center 80;`;
-    let body: { elements?: OsmElement[] } | undefined;
+    let body: { elements?: OsmElement[]; remark?: string } | undefined;
     let lastError: unknown;
     for (const endpoint of ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']) {
       let response: Awaited<ReturnType<OsmFetcher>>;
       try {
         response = await fetcher(`${endpoint}?data=${encodeURIComponent(query)}`, {
-          headers: { 'User-Agent': 'GeoIdentity/1.0 (https://github.com/AiLi1337/GeoIdentity)' },
+          headers: {
+            'User-Agent': 'GeoIdentity/1.0 (https://github.com/AiLi1337/GeoIdentity)',
+            'Accept': 'application/json'
+          },
           signal: AbortSignal.timeout(45000)
         });
       } catch (error) {
@@ -172,7 +176,27 @@ export async function syncOsmApartments(
         lastError = new Error(`HTTP ${response.status}`);
         continue;
       }
-      body = await response.json() as { elements?: OsmElement[] };
+      const contentType = response.headers?.get?.('content-type')?.toLowerCase() || '';
+      if (contentType && !contentType.includes('json')) {
+        lastError = new Error(`Non-JSON Overpass response (${contentType})`);
+        continue;
+      }
+      let parsed: { elements?: OsmElement[]; remark?: string };
+      try {
+        parsed = await response.json() as { elements?: OsmElement[]; remark?: string };
+      } catch (error) {
+        // Overpass mirrors occasionally return HTTP 200 XML/HTML error pages when overloaded or rate-limited.
+        if (error instanceof SyntaxError && /unexpected token\s+['"]?</i.test(error.message)) {
+          lastError = error;
+          continue;
+        }
+        throw error;
+      }
+      if (typeof parsed?.remark === 'string' && /timeout|runtime error|too many requests|out of memory|dispatcher/i.test(parsed.remark)) {
+        lastError = new Error(`Overpass remark: ${parsed.remark}`);
+        continue;
+      }
+      body = parsed;
       break;
     }
     if (!body) throw new OsmQueryUnavailableError(area.city, lastError);

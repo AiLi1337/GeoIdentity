@@ -302,6 +302,21 @@ assert.equal(await syncOsmApartmentsIfAvailable(async () => { throw new Error('n
   'an upstream outage skips this run without publishing a new snapshot');
 assert.equal(await syncOsmApartmentsIfAvailable(async () => ({ ok: false, status: 406, json: async () => ({}) }), testAreas), null,
   'HTTP 406 from both endpoints preserves the existing snapshot');
+assert.equal(await syncOsmApartmentsIfAvailable(async () => ({
+  ok: true,
+  headers: { get: (name: string) => name.toLowerCase() === 'content-type' ? 'application/osm3s+xml; charset=utf-8' : null },
+  json: async () => { throw new SyntaxError('Unexpected token \'<\', "<?xml vers"... is not valid JSON'); }
+}), testAreas), null, 'HTTP 200 XML/HTML Overpass error page from both endpoints preserves the existing snapshot');
+assert.equal(await syncOsmApartmentsIfAvailable(async () => ({
+  ok: true,
+  json: async () => { throw new SyntaxError('Unexpected token \'<\', "<?xml vers"... is not valid JSON'); }
+}), testAreas), null, 'HTTP 200 XML error page without content-type header still degrades gracefully');
+assert.deepEqual(await syncOsmApartments(async (url) => {
+  if (url.startsWith('https://overpass-api.de/')) {
+    return { ok: true, json: async () => ({ elements: [], remark: 'runtime error: Query timed out in "query" at line 1 after 25 seconds.' }) };
+  }
+  return fetchOk(url);
+}, testAreas), result, 'Overpass runtime timeout remark falls back to the second endpoint');
 await assert.rejects(syncOsmApartmentsIfAvailable(async () => ({ ok: true, json: async () => ({ elements: 'invalid' }) }), testAreas),
   /Invalid OpenStreetMap response/, 'malformed data must still fail the run');
 await assert.rejects(syncOsmApartmentsIfAvailable(async () => ({ ok: true, json: async () => { throw new SyntaxError('invalid JSON'); } }), testAreas),
