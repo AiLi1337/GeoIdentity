@@ -11,7 +11,7 @@
     "lng": 4.845502,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00263b62-1d8e-47c3-b250-b2efad46c915",
@@ -25,21 +25,7 @@
     "lng": 13.418139,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "003abc22-f591-4cb9-bfdf-b75ca3b48616",
-    "building": "apartments",
-    "street": "CALLE MALLORCA 235",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08008",
-    "countryCode": "ES",
-    "lat": 41.391953,
-    "lng": 2.159874,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "003b03b5-3aad-432c-888d-6463800e364c",
@@ -53,7 +39,7 @@
     "lng": 4.869431,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00575c71-2125-492a-a63d-8408808a7989",
@@ -67,7 +53,7 @@
     "lng": 4.84883,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "005f112e-21a0-4344-af40-1d63dd7d3b73",
@@ -81,7 +67,7 @@
     "lng": 4.871183,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00706076-20a2-478c-861f-a482d4be876f",
@@ -95,7 +81,7 @@
     "lng": 4.851326,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00750422-fc46-454f-9822-d36fa72601cf",
@@ -109,7 +95,7 @@
     "lng": 4.868799,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "007ea02f-ee65-4def-8d30-e8227e238f4c",
@@ -123,7 +109,7 @@
     "lng": 4.874886,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00898949-5cd5-449c-b75b-8c179d72ecb7",
@@ -137,7 +123,7 @@
     "lng": 4.868701,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "008a75b7-1995-4409-bd10-c5df3dff715d",
@@ -151,7 +137,7 @@
     "lng": 4.872263,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "009ab379-29f2-4889-8e1c-54e72e6fd0b9",
@@ -165,11 +151,11 @@
     "lng": 4.850966,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00a9ab3f-63b7-4499-bdb7-87b69ebfe5b5",
-    "building": "apartments",
+    "building": "residential",
     "street": "Schliemannstraße 42",
     "city": "Berlin",
     "state": "BE",
@@ -179,7 +165,7 @@
     "lng": 13.417097,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00e47b7c-1bcf-4302-8c48-32537a0154a2",
@@ -193,7 +179,7 @@
     "lng": 4.871844,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00f08323-7115-4184-8f47-5b6b88f6ef6c",
@@ -207,7 +193,7 @@
     "lng": 4.849512,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "00f1fbd3-f2ed-40d6-8952-20e15fea3bd6",
@@ -221,7 +207,7 @@
     "lng": 4.869341,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01343389-1346-485e-a87d-35fc0045ee68",
@@ -235,7 +221,7 @@
     "lng": -3.678008,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01352270-72c1-442f-aff6-ba7b6947eb57",
@@ -249,7 +235,7 @@
     "lng": 4.869903,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01454e0b-71e0-4376-9837-33540f768b56",
@@ -263,11 +249,11 @@
     "lng": 2.15537,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0150b1b9-3cba-4077-a0f3-b8d396eb50e8",
-    "building": "apartments",
+    "building": "residential",
     "street": "Schliemannstraße 43",
     "city": "Berlin",
     "state": "BE",
@@ -277,7 +263,7 @@
     "lng": 13.416865,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "015f4a5e-6bf7-4144-86fc-c8fbbfc8aa21",
@@ -291,7 +277,7 @@
     "lng": 4.868587,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01810302-fdd6-488e-b18c-a5b8941d2f52",
@@ -305,7 +291,7 @@
     "lng": 4.848119,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01a2a5ed-5724-4b5b-b1ce-313f42fc1628",
@@ -319,7 +305,7 @@
     "lng": 2.156363,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "01ad495e-3128-46f2-8f32-e1733c096b78",
@@ -333,7 +319,7 @@
     "lng": 2.160309,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "02039159-bac7-4197-9829-92f8039f8036",
@@ -347,21 +333,21 @@
     "lng": 13.414721,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
-    "id": "02102c56-41f1-49cf-808a-d0ff20825955",
+    "id": "023ca73a-1b4c-49dc-8ed8-4d451074be71",
     "building": "apartments",
-    "street": "CALLE PROVENÇA 230",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08036",
-    "countryCode": "ES",
-    "lat": 41.391315,
-    "lng": 2.157142,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "street": "Diergaardesingel 18",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3014 AA",
+    "countryCode": "NL",
+    "lat": 51.92215,
+    "lng": 4.465961,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0290f82a-7f86-4fee-aaab-097d61f0235c",
@@ -375,7 +361,7 @@
     "lng": 4.850227,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "02a32bcb-9db2-4737-b5dc-6cbd0e0848ad",
@@ -389,7 +375,7 @@
     "lng": -3.676779,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "02b33088-cac1-44c4-93fd-c9b97657e387",
@@ -403,7 +389,7 @@
     "lng": 2.15537,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "02c01495-140f-4d50-9021-098968f6c02a",
@@ -417,21 +403,7 @@
     "lng": 6.119089,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "02c5c7f9-b875-4e59-b6e8-fc624292768d",
-    "building": "apartments",
-    "street": "CALLE VALENCIA 235",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08007",
-    "countryCode": "ES",
-    "lat": 41.391603,
-    "lng": 2.161689,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "02cac100-ed18-4e45-9f85-11f5f0913909",
@@ -445,21 +417,7 @@
     "lng": 4.847186,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "02f9b258-bdc2-4491-bbd2-1888fe57fbc6",
-    "building": "apartments",
-    "street": "CALLE D'ARIBAU 70",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08011",
-    "countryCode": "ES",
-    "lat": 41.388935,
-    "lng": 2.158793,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "030e4e44-08b0-4956-ae5f-c678760f1bfa",
@@ -473,21 +431,7 @@
     "lng": 6.11855,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "03286318-1d02-4489-a36e-d42c27b95b2c",
-    "building": "apartments",
-    "street": "CALLE D'ARIBAU 79",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08036",
-    "countryCode": "ES",
-    "lat": 41.389383,
-    "lng": 2.157837,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "032f8d7b-0fc7-4162-963e-fd51960c0ed5",
@@ -501,7 +445,7 @@
     "lng": 4.849,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0340bfaf-848b-4839-8a84-8d65cf287936",
@@ -515,7 +459,7 @@
     "lng": 9.9706,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "034811be-2480-4ae9-b80f-4890cf0066f9",
@@ -529,21 +473,7 @@
     "lng": -3.675174,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "035bc92a-a062-48c2-a7a8-908498be3b70",
-    "building": "apartments",
-    "street": "CALLE D'ARIBAU 101",
-    "city": "Barcelona",
-    "state": "CT",
-    "postcode": "08036",
-    "countryCode": "ES",
-    "lat": 41.390219,
-    "lng": 2.156721,
-    "dataset": "es/countrywide",
-    "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "03676d7a-970f-4b0c-95ef-09dff4db47fb",
@@ -557,7 +487,7 @@
     "lng": -97.750023,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "03c0c2d4-fb32-4a5c-a139-8825497d1a76",
@@ -571,7 +501,7 @@
     "lng": 9.971257,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "03eec149-930e-4c0f-9e85-ffdf5613df80",
@@ -585,7 +515,7 @@
     "lng": -97.743927,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "041d6f26-9548-4cd6-9338-d44ef5681155",
@@ -599,7 +529,7 @@
     "lng": -3.677361,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "041e67af-177d-49f8-adf1-de7a68c0c158",
@@ -613,7 +543,7 @@
     "lng": -3.675681,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "043987b8-8669-411f-8fa8-a4d012137f5b",
@@ -627,7 +557,49 @@
     "lng": 4.848317,
     "dataset": "fr/69/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "044bd827-fd64-499b-bc94-001b73ee2a5e",
+    "building": "apartments",
+    "street": "CALLE D'ARIBAU 51",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08011",
+    "countryCode": "ES",
+    "lat": 41.388313,
+    "lng": 2.159243,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "047de1b9-a370-4014-9942-056e86b889d9",
+    "building": "apartments",
+    "street": "Provenierssingel 89",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 EJ",
+    "countryCode": "NL",
+    "lat": 51.926674,
+    "lng": 4.468906,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "04f8b8d1-ea50-429e-83b7-b4bf57d1b67f",
+    "building": "house",
+    "street": "Klein-Coolstraat 20",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 XS",
+    "countryCode": "NL",
+    "lat": 51.926773,
+    "lng": 4.466624,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0546fb04-5b4d-47dc-8342-403884c14b16",
@@ -641,7 +613,7 @@
     "lng": 2.335724,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "05ca5edb-42e9-49d2-b90f-194ab618b43d",
@@ -655,7 +627,35 @@
     "lng": 13.416491,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "05fa0993-a93f-4ccf-9272-bf6c6080d021",
+    "building": "apartments",
+    "street": "Provenierssingel 66",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 EN",
+    "countryCode": "NL",
+    "lat": 51.926823,
+    "lng": 4.471009,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "060eb09d-193a-496e-9c4d-0e6f68d21a59",
+    "building": "apartments",
+    "street": "CALLE MUNTANER 91",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08036",
+    "countryCode": "ES",
+    "lat": 41.388449,
+    "lng": 2.156813,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "06357e01-0dc6-473c-bce0-72d5a4386888",
@@ -669,7 +669,7 @@
     "lng": 4.465842,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "064dcd7c-4607-4597-b668-c158bc4ce6e8",
@@ -683,7 +683,35 @@
     "lng": -97.743729,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "068d28f6-612b-446e-9b40-7d255b1b4abc",
+    "building": "apartments",
+    "street": "CALLE D'ENRIC GRANADOS 19",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08007",
+    "countryCode": "ES",
+    "lat": 41.388229,
+    "lng": 2.161547,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "06ee6a80-2f03-424f-b442-6e926f5cc4a6",
+    "building": "apartments",
+    "street": "CALLE D'ARIBAU 57",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08011",
+    "countryCode": "ES",
+    "lat": 41.388474,
+    "lng": 2.15904,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0772f2b5-9507-4dae-a74c-a4ace7134b27",
@@ -697,7 +725,7 @@
     "lng": -3.676816,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0792ee3a-c110-429b-adfa-40b6f48b152a",
@@ -711,7 +739,7 @@
     "lng": 13.416119,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "08839abc-2763-43b1-aaaf-6ca50d9196b9",
@@ -725,7 +753,7 @@
     "lng": 13.418059,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0938af9f-65be-4754-b3b4-4f6e0d84e8e8",
@@ -739,7 +767,7 @@
     "lng": 9.971795,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "096059f4-cc9d-4068-bf83-47517db082db",
@@ -753,7 +781,7 @@
     "lng": 6.116993,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "097f696a-e0de-4158-8bc6-f26f8747dd76",
@@ -767,7 +795,7 @@
     "lng": 9.972674,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "09860efe-e651-4eda-a847-010868111322",
@@ -781,7 +809,7 @@
     "lng": 13.416096,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "09a678b3-472a-423a-9095-5cc3690a4d59",
@@ -795,7 +823,21 @@
     "lng": -3.67704,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "09aed43d-2d65-4f87-8939-f46f54805c25",
+    "building": "house",
+    "street": "Harddraverstraat 10",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 XK",
+    "countryCode": "NL",
+    "lat": 51.926331,
+    "lng": 4.467411,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0a173659-69bc-4981-bd89-3d4a0111ca11",
@@ -809,7 +851,7 @@
     "lng": 2.335723,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0a5af156-b064-4f3d-8e56-5a935048a258",
@@ -823,7 +865,7 @@
     "lng": 6.118036,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0a7a9ff4-852b-405b-a6a8-7255b27fd2a0",
@@ -837,7 +879,7 @@
     "lng": 2.336897,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0acdebfc-15ac-4050-97c9-bb3a50c31d96",
@@ -851,7 +893,7 @@
     "lng": 13.419352,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0b2e8f08-1aa6-4252-88c0-dca5a776838d",
@@ -865,7 +907,7 @@
     "lng": 13.417168,
     "dataset": "de/berlin",
     "license": "DL-DE-ZERO-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0b56f552-c822-432b-9908-4e63ce56ae91",
@@ -879,7 +921,7 @@
     "lng": -3.678465,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0b648b28-480a-422a-99ca-a8454383efe0",
@@ -893,7 +935,21 @@
     "lng": 6.124901,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "0bb44b97-06e9-44a4-9ca1-c96e6a33ae5e",
+    "building": "apartments",
+    "street": "CALLE D'ENRIC GRANADOS 4",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08007",
+    "countryCode": "ES",
+    "lat": 41.388451,
+    "lng": 2.161682,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0be24303-31c4-4723-9a31-b899afe63aac",
@@ -907,7 +963,7 @@
     "lng": -3.676871,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0c45ffd2-bd7b-437b-bd06-b8b415f89a95",
@@ -921,7 +977,7 @@
     "lng": -3.675139,
     "dataset": "es/countrywide",
     "license": "CC-BY-4.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0c80efef-333b-4a1a-bc18-413c32348b51",
@@ -935,7 +991,7 @@
     "lng": 9.971953,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0cd28619-fbf0-4d34-8c17-6b1b887d5431",
@@ -949,7 +1005,7 @@
     "lng": 9.969907,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0d896f5a-412b-4307-919d-efb52bec78da",
@@ -963,7 +1019,7 @@
     "lng": 9.970446,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "0d8cc641-3ac2-4825-bbfd-b37db6198511",
@@ -977,7 +1033,21 @@
     "lng": -97.743027,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "0f4fa6e9-819e-4ba6-b37f-ac16bb070e9d",
+    "building": "apartments",
+    "street": "CALLE D'ARAGO 214",
+    "city": "Barcelona",
+    "state": "CT",
+    "postcode": "08011",
+    "countryCode": "ES",
+    "lat": 41.388264,
+    "lng": 2.159962,
+    "dataset": "es/countrywide",
+    "license": "CC-BY-4.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "0fa9c922-54a2-4a1e-9374-7cab76d05632",
@@ -991,7 +1061,7 @@
     "lng": 9.970856,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "10bddbd4-7e66-4a98-a8d8-6607b5c041fc",
@@ -1005,7 +1075,7 @@
     "lng": 2.334154,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "113ddf0d-b23e-4d54-b5ee-c92f82913edf",
@@ -1019,7 +1089,7 @@
     "lng": 6.116408,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "12b9d782-d47b-415e-8057-abe006be6fc5",
@@ -1033,7 +1103,21 @@
     "lng": 9.967307,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "12ec0844-7d8f-4a0b-80af-170a21b17e99",
+    "building": "apartments",
+    "street": "Proveniersstraat 63",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 CH",
+    "countryCode": "NL",
+    "lat": 51.926754,
+    "lng": 4.471137,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "12fbfe85-bdad-4f68-8168-f8129604792e",
@@ -1047,7 +1131,21 @@
     "lng": 6.116804,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "142fd15a-65c3-4a4d-a493-2f5667e1a93d",
+    "building": "apartments",
+    "street": "Spoorsingel 88",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 GP",
+    "countryCode": "NL",
+    "lat": 51.926804,
+    "lng": 4.468801,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "144a3a8e-1110-448d-b4cd-c77ca3c3e3bd",
@@ -1061,7 +1159,7 @@
     "lng": 6.117013,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "14b3e10e-63ff-42fa-a86f-6ee6d4392257",
@@ -1075,7 +1173,7 @@
     "lng": 9.967761,
     "dataset": "de/hh/statewide",
     "license": "DL-DE-BY-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "15d4ce64-d849-4e76-81e6-9f84bd3ff169",
@@ -1089,7 +1187,7 @@
     "lng": 2.337212,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "173fd023-9133-4d5e-aaa5-24da71cf7957",
@@ -1103,7 +1201,7 @@
     "lng": 2.333862,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "19ebb49d-9e8d-47f5-92f3-8793c0b4821d",
@@ -1117,7 +1215,7 @@
     "lng": -97.74321,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "19f0939d-b009-4afc-970b-25acb625e8cf",
@@ -1131,7 +1229,7 @@
     "lng": 4.465405,
     "dataset": "BAG Light",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "1ab4fbb2-48e5-4481-a189-6b4597ae1b59",
@@ -1145,7 +1243,7 @@
     "lng": 6.116754,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "1b6c073e-d921-42cb-b5f9-83fb49322cad",
@@ -1159,7 +1257,7 @@
     "lng": 6.115963,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "1ba3e039-ad22-4453-a0cc-f8c3728a51c6",
@@ -1173,7 +1271,7 @@
     "lng": 2.33713,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "1c963920-0954-46e9-b727-bfbfc01ae272",
@@ -1187,7 +1285,21 @@
     "lng": 6.115373,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
+  },
+  {
+    "id": "1cdc9230-2651-4de7-8bc8-3c84677f1800",
+    "building": "apartments",
+    "street": "Provenierssingel 68",
+    "city": "Rotterdam",
+    "state": "ZH",
+    "postcode": "3033 EN",
+    "countryCode": "NL",
+    "lat": 51.926819,
+    "lng": 4.471005,
+    "dataset": "BAG Light",
+    "license": "CC0-1.0",
+    "release": "2026-12-16.0"
   },
   {
     "id": "203150f7-03af-416b-a989-99038509e759",
@@ -1201,7 +1313,7 @@
     "lng": 2.333362,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "20c0b20c-0ed0-40d2-8476-0fa496cfde65",
@@ -1215,7 +1327,7 @@
     "lng": 2.33732,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "20c61b38-4d57-4301-8d52-e3e3b406b8fc",
@@ -1229,7 +1341,7 @@
     "lng": 6.118535,
     "dataset": "lu/countrywide",
     "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "2427337e-21c1-4165-8fc7-54c5ff0abb7e",
@@ -1243,35 +1355,7 @@
     "lng": 2.335563,
     "dataset": "fr/75/statewide",
     "license": "etalab-2.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "2532f7bd-b308-442b-b2c2-f621d3b0e92a",
-    "building": "apartments",
-    "street": "Harddraverstraat 49",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XJ",
-    "countryCode": "NL",
-    "lat": 51.926167,
-    "lng": 4.465659,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "30c6c853-f6be-476b-8d1f-28eebe84cbd8",
-    "building": "apartments",
-    "street": "Harddraverstraat 47",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XJ",
-    "countryCode": "NL",
-    "lat": 51.926186,
-    "lng": 4.465769,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "42258604-a598-467b-a7fd-5e64d26c48ce",
@@ -1285,7 +1369,7 @@
     "lng": -97.74424,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "448c9f70-df55-40a1-b628-f0b5c14674ba",
@@ -1299,7 +1383,7 @@
     "lng": -97.744858,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "4867eeb8-5e68-4e8b-85ae-817addc9eced",
@@ -1313,7 +1397,7 @@
     "lng": -97.744461,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "4b4b2102-e35b-4dce-bf68-d94f7d3d9ed0",
@@ -1327,7 +1411,7 @@
     "lng": -97.744385,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   },
   {
     "id": "4c722b74-925d-4e44-974d-a7e9a228825a",
@@ -1341,90 +1425,6 @@
     "lng": -97.74836,
     "dataset": "National Address Database",
     "license": "LicenseRef-Public-Domain-US",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "4e47a6a1-c046-4330-9c96-f2e850316268",
-    "building": "apartments",
-    "street": "Harddraverstraat 43",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XJ",
-    "countryCode": "NL",
-    "lat": 51.926208,
-    "lng": 4.465919,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "7fcf6340-8308-4e88-a611-8902ea64d334",
-    "building": "apartments",
-    "street": "Baljuwplein 30",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XB",
-    "countryCode": "NL",
-    "lat": 51.926136,
-    "lng": 4.465435,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "82d6790e-3d76-4f62-84ff-1ba1896670a3",
-    "building": "apartments",
-    "street": "Baljuwplein 28",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XB",
-    "countryCode": "NL",
-    "lat": 51.926189,
-    "lng": 4.465419,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "8e2daea9-e805-4c29-86a5-4a81552c936d",
-    "building": "apartments",
-    "street": "Baljuwplein 26",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XB",
-    "countryCode": "NL",
-    "lat": 51.926235,
-    "lng": 4.465405,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "bd66c455-d831-4027-b9e6-7077846cda51",
-    "building": "apartments",
-    "street": "Baljuwplein 27",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XB",
-    "countryCode": "NL",
-    "lat": 51.926189,
-    "lng": 4.465419,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
-  },
-  {
-    "id": "cf2717a3-a152-4f06-a94b-1a1eb85b7247",
-    "building": "apartments",
-    "street": "Baljuwplein 29",
-    "city": "Rotterdam",
-    "state": "ZH",
-    "postcode": "3033 XB",
-    "countryCode": "NL",
-    "lat": 51.926136,
-    "lng": 4.465435,
-    "dataset": "BAG Light",
-    "license": "CC0-1.0",
-    "release": "2026-11-18.0"
+    "release": "2026-12-16.0"
   }
 ]
