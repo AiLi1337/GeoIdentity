@@ -1,11 +1,11 @@
 {
-  "version": "v2026.12.20.023603044",
-  "lastUpdated": "2026-12-20T02:36:03.044Z",
-  "lastUpdatedFormattedZh": "2026-12-20 02:36:03 (UTC)",
-  "lastUpdatedFormattedEn": "2026-12-20 02:36:03 UTC",
-  "metadataUpdatedAt": "2026-12-20T02:36:03.044Z",
-  "metadataUpdatedFormattedZh": "2026-12-20 02:36:03 (UTC)",
-  "metadataUpdatedFormattedEn": "2026-12-20 02:36:03 UTC",
+  "version": "v2026.12.22.043608306",
+  "lastUpdated": "2026-12-22T04:36:08.306Z",
+  "lastUpdatedFormattedZh": "2026-12-22 04:36:08 (UTC)",
+  "lastUpdatedFormattedEn": "2026-12-22 04:36:08 UTC",
+  "metadataUpdatedAt": "2026-12-22T04:36:08.306Z",
+  "metadataUpdatedFormattedZh": "2026-12-22 04:36:08 (UTC)",
+  "metadataUpdatedFormattedEn": "2026-12-22 04:36:08 UTC",
   "healthStatus": "HEALTHY",
   "syncSchedule": "Scheduled daily at 00:00 UTC; GitHub Actions may start later",
   "totalCountries": 38,
@@ -632,12 +632,6 @@
   },
   "syncLogs": [
     {
-      "timestamp": "2026-09-26T02:44:08.191Z",
-      "action": "DAILY_AUTOMATED_SYNC",
-      "status": "SUCCESS",
-      "message": "已同步 OpenStreetMap 公开住宅建筑门牌 110 处。其余地址来自仓库静态数据；已检查 604 处地址坐标是否为数字，未核验 AVS 或邮政投递。"
-    },
-    {
       "timestamp": "2026-11-20T03:38:31.080Z",
       "action": "SNAPSHOT_STATISTICS_RECONCILED",
       "status": "SUCCESS",
@@ -687,6 +681,12 @@
     },
     {
       "timestamp": "2026-12-20T02:36:03.044Z",
+      "action": "DAILY_AUTOMATED_SYNC",
+      "status": "SUCCESS",
+      "message": "已同步 OpenStreetMap 公开住宅建筑门牌 337 处、Overture Maps 开放许可住宅门牌 102 处。其余地址来自仓库静态数据；已检查 963 处地址坐标与字段格式，未核验 AVS 或邮政投递。"
+    },
+    {
+      "timestamp": "2026-12-22T04:36:08.306Z",
       "action": "DAILY_AUTOMATED_SYNC",
       "status": "SUCCESS",
       "message": "已同步 OpenStreetMap 公开住宅建筑门牌 337 处、Overture Maps 开放许可住宅门牌 102 处。其余地址来自仓库静态数据；已检查 963 处地址坐标与字段格式，未核验 AVS 或邮政投递。"
