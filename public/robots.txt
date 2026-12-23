@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://vllme.com/sitemap.xml
+Sitemap: https://address.vllme.com/sitemap.xml
