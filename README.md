@@ -19,7 +19,7 @@
 
 ---
 
-🌐 **线上演示与正式访问**：[https://vllme.com/](https://vllme.com/) （备用镜像：[https://address.vllme.com/](https://address.vllme.com/)）
+🌐 **线上演示与正式访问**：[https://address.vllme.com/](https://address.vllme.com/)
 
 ---
 
@@ -107,7 +107,7 @@ npx wrangler pages deploy dist --project-name geo-identity --branch main
 
 ### 绑定自定义域名 (Custom Domains)
 
-想要使用自己的域名（如 `vllme.com` 或 `address.yourdomain.com`）：
+想要使用自己的域名（如 `address.yourdomain.com`）：
 
 1. 进入 Cloudflare Dashboard ➔ **Workers & Pages** ➔ 点击你的 Pages 项目；
 2. 切换到 **自定义域 (Custom domains)** 选项卡；
