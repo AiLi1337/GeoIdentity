@@ -6,7 +6,9 @@ import { AREAS, syncOsmApartments, syncOsmApartmentsIfAvailable, assertOsmSnapsh
 import {
   OVERTURE_AREAS,
   ALLOWED_OVERTURE_LICENSES,
+  DEFAULT_OVERTURE_RELEASE,
   OvertureQueryUnavailableError,
+  compareOvertureReleases,
   syncOvertureResidential,
   syncOvertureResidentialIfAvailable,
   assertOvertureSnapshotContinuity,
@@ -406,7 +408,7 @@ const mockOvertureAreas: OvertureSyncArea[] = [
 const mockOvertureData = await syncOvertureResidential(async (area) => {
   if (area.countryCode === 'FR') {
     return {
-      release: '2026-11-18.0',
+      release: DEFAULT_OVERTURE_RELEASE,
       buildings: [
         { subtype: 'residential', class: 'apartments', bbox: { xmin: 2.3340, ymin: 48.8340, xmax: 2.3345, ymax: 48.8345 } },
         { subtype: 'commercial', class: 'hotel', bbox: { xmin: 2.3360, ymin: 48.8360, xmax: 2.3365, ymax: 48.8365 } },
@@ -427,7 +429,7 @@ const mockOvertureData = await syncOvertureResidential(async (area) => {
     };
   }
   return {
-    release: '2026-11-18.0',
+    release: DEFAULT_OVERTURE_RELEASE,
     buildings: [
       { subtype: 'residential', class: 'house', bbox: { xmin: 4.8700, ymin: 52.3540, xmax: 4.8705, ymax: 52.3545 } }
     ],
@@ -452,6 +454,28 @@ assert.throws(
   () => assertOvertureSnapshotContinuity(currentOvertureSnapshot as any, mockOvertureData),
   /Incomplete Overture Maps snapshot/,
   'partial Overture response cannot replace current snapshot'
+);
+assert(compareOvertureReleases('2026-11-18.0', '2026-12-16.0') < 0, 'older Overture release sorts before newer release');
+assert(compareOvertureReleases('2026-12-16.2', '2026-12-16.10') < 0, 'Overture release patch numbers compare numerically');
+const downgradedOverture = (currentOvertureSnapshot as any[]).map(addr => ({ ...addr, release: '2026-11-18.0' }));
+assert.throws(
+  () => assertOvertureSnapshotContinuity(currentOvertureSnapshot as any, downgradedOverture),
+  /release downgraded/,
+  'Overture continuity refuses to downgrade to an older release'
+);
+assert.doesNotThrow(
+  () => assertOvertureSnapshotContinuity(currentOvertureSnapshot as any, currentOvertureSnapshot as any),
+  'same-release Overture snapshot passes continuity check'
+);
+let transientAttempts = 0;
+assert.deepEqual(
+  await syncOsmApartments(async (url) => {
+    transientAttempts++;
+    if (transientAttempts <= 2) return { ok: false, status: 502, json: async () => ({}) };
+    return fetchOk(url);
+  }, outsideCenterArea, { maxAttempts: 2, retryDelayMs: 0, areaDelayMs: 0 }),
+  await syncOsmApartments(fetchOk, outsideCenterArea),
+  'transient 502 across both Overpass mirrors succeeds on retry round'
 );
 const ovScopes = new Set(OVERTURE_AREAS.map(a => `${a.countryCode}:${a.state}`));
 for (const addr of currentOvertureSnapshot as any[]) {

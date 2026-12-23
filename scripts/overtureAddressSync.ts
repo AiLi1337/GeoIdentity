@@ -81,7 +81,17 @@ export class OvertureQueryUnavailableError extends Error {
 }
 
 export const OVERTURE_STAC_CATALOG_URL = 'https://stac.overturemaps.org/catalog.json';
-export const DEFAULT_OVERTURE_RELEASE = '2026-11-18.0';
+export const DEFAULT_OVERTURE_RELEASE = '2026-12-16.0';
+
+export function compareOvertureReleases(a: string, b: string): number {
+  const matchA = /^(\d{4}-\d{2}-\d{2})\.(\d+)$/.exec(a.trim());
+  const matchB = /^(\d{4}-\d{2}-\d{2})\.(\d+)$/.exec(b.trim());
+  if (matchA && matchB) {
+    if (matchA[1] !== matchB[1]) return matchA[1] < matchB[1] ? -1 : 1;
+    return Number(matchA[2]) - Number(matchB[2]);
+  }
+  return a.localeCompare(b);
+}
 
 export const ALLOWED_OVERTURE_LICENSES = new Set<string>([
   'CC0-1.0',
@@ -232,19 +242,17 @@ function createLiveOvertureFetcher(releaseOverride?: string): OvertureAreaFetche
   async function loadIndex() {
     if (!indexPromise) {
       indexPromise = (async () => {
-        let release = releaseOverride || DEFAULT_OVERTURE_RELEASE;
-        if (!releaseOverride) {
-          try {
-            const catRes = await fetchWithTimeout(OVERTURE_STAC_CATALOG_URL);
-            if (catRes.ok) {
-              const cat = await catRes.json() as { latest?: string };
-              if (cat.latest && /^\d{4}-\d{2}-\d{2}\.\d+$/.test(cat.latest)) {
-                release = cat.latest;
-              }
-            }
-          } catch {
-            // Fall back to known stable release when catalog discovery fails.
+        let release = releaseOverride || '';
+        if (!release) {
+          const catRes = await fetchWithTimeout(OVERTURE_STAC_CATALOG_URL);
+          if (!catRes.ok) {
+            throw new Error(`Overture STAC catalog returned HTTP ${catRes.status}`);
           }
+          const cat = await catRes.json() as { latest?: string };
+          if (!cat.latest || !/^\d{4}-\d{2}-\d{2}\.\d+$/.test(cat.latest)) {
+            throw new Error(`Overture STAC catalog missing valid latest release`);
+          }
+          release = cat.latest;
         }
         const indexUrl = `https://stac.overturemaps.org/${release}/collections.parquet`;
         const idxFile = await asyncBufferFromUrl({ url: indexUrl, fetch: fetchWithTimeout });
@@ -259,6 +267,7 @@ function createLiveOvertureFetcher(releaseOverride?: string): OvertureAreaFetche
           bldgItems: rows.filter(r => r.collection === 'building' && r.bbox && r.assets?.aws?.href)
         };
       })();
+      indexPromise.catch(() => { indexPromise = null; });
     }
     return indexPromise;
   }
@@ -476,20 +485,28 @@ export async function syncOvertureResidentialIfAvailable(
 }
 
 export function assertOvertureSnapshotContinuity(
-  previous: Pick<OvertureResidentialAddress, 'id' | 'state' | 'countryCode'>[],
-  next: Pick<OvertureResidentialAddress, 'id' | 'state' | 'countryCode'>[]
+  previous: Array<Pick<OvertureResidentialAddress, 'id' | 'state' | 'countryCode'> & { release?: string }>,
+  next: Array<Pick<OvertureResidentialAddress, 'id' | 'state' | 'countryCode'> & { release?: string }>
 ): void {
   const nextByScope = new Map<string, Set<string>>();
   const seenIds = new Set<string>();
   const previousScopes = new Map<string, string>();
+  let maxPreviousRelease: string | null = null;
   for (const addr of previous) {
     previousScopes.set(addr.id, `${addr.countryCode}:${addr.state}`);
+    if (addr.release && (!maxPreviousRelease || compareOvertureReleases(addr.release, maxPreviousRelease) > 0)) {
+      maxPreviousRelease = addr.release;
+    }
   }
+  let minNextRelease: string | null = null;
   for (const addr of next) {
     if (seenIds.has(addr.id)) {
       throw new Error(`Duplicate Overture Maps object ${addr.id} in the next snapshot`);
     }
     seenIds.add(addr.id);
+    if (addr.release && (!minNextRelease || compareOvertureReleases(addr.release, minNextRelease) < 0)) {
+      minNextRelease = addr.release;
+    }
     const scope = `${addr.countryCode}:${addr.state}`;
     const prevScope = previousScopes.get(addr.id);
     if (prevScope && prevScope !== scope) {
@@ -511,6 +528,9 @@ export function assertOvertureSnapshotContinuity(
     if (nextCount < minRequired) {
       throw new Error(`Incomplete Overture Maps snapshot for ${scope}: got ${nextCount}/${prevCount} residential buildings`);
     }
+  }
+  if (maxPreviousRelease && minNextRelease && compareOvertureReleases(minNextRelease, maxPreviousRelease) < 0) {
+    throw new Error(`Overture Maps snapshot release downgraded from ${maxPreviousRelease} to ${minNextRelease}`);
   }
 }
 
