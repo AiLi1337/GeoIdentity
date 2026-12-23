@@ -303,7 +303,7 @@ export const zh = {
     termsOfService: '服务条款 (严禁非法使用)',
     disclaimer: '免责声明',
     cloudflareNotice: '纯静态安全架构 · 零服务器依赖 · 支持 Cloudflare Pages',
-    copyright: '© 2024-2026 GeoIdentity. 保留所有权利。本工具仅供合法开发测试与学术研究使用。'
+    copyright: '© 2024-2026 GeoIdentity. 基于 MIT 开源协议发布。本工具仅供合法开发测试与学术研究使用。'
   },
   disclaimerModal: {
     title: '法律免责声明与服务条款',

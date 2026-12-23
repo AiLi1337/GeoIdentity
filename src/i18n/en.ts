@@ -303,7 +303,7 @@ export const en = {
     termsOfService: 'Terms of Service (Anti-Fraud Policy)',
     disclaimer: 'Legal Disclaimer',
     cloudflareNotice: 'Pure Static Architecture · Zero Server Dependency · Cloudflare Pages Ready',
-    copyright: '© 2024-2026 GeoIdentity. All rights reserved. Intended strictly for legitimate development and testing purposes.'
+    copyright: '© 2024-2026 GeoIdentity. Released under the MIT License. Intended strictly for legitimate development and testing purposes.'
   },
   disclaimerModal: {
     title: 'Legal Disclaimer & Terms of Service',

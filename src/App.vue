@@ -203,7 +203,7 @@
               </div>
             </div>
 
-            <!-- 4. Client-side Privacy & Ads -->
+            <!-- 4. Client-side Privacy -->
             <a
               href="/privacy.html"
               class="p-4 rounded-2xl bg-white/80 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between cursor-pointer hover:border-emerald-400 transition-all"
