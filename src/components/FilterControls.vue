@@ -27,7 +27,7 @@
       </div>
     </div>
 
-    <!-- Compact 4 Address Mode Selection Cards (C / A / B / OSM) -->
+    <!-- Compact 4 Address Mode Selection Cards (A / B / C / OSM) -->
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-2.5">
       <button
         v-for="item in modeComparisonItems"
@@ -305,30 +305,6 @@ const sourcedCountriesSummary = computed(() => {
 
 const modeComparisonItems = computed(() => [
   {
-    mode: 'landmark' as AddressMode,
-    icon: Building2,
-    title: t('addressMode.landmarkShort'),
-    shortSummary: t('addressMode.landmarkCompactDesc'),
-    globalCoverage: t('addressMode.landmarkGlobalCoverage', {
-      countries: poolStats.landmarkCountriesCount,
-      total: poolStats.totalCountries,
-      count: poolStats.landmarkCount
-    }),
-    titleColor: 'text-blue-600 dark:text-blue-400',
-    activeCardClass: 'cursor-pointer bg-blue-50/70 dark:bg-blue-950/40 border-blue-500/80 shadow-xs ring-1 ring-blue-500/30',
-    idleCardClass: 'cursor-pointer bg-slate-50/60 dark:bg-slate-800/40 border-slate-200/80 dark:border-slate-800 hover:border-blue-300 dark:hover:border-blue-700',
-    activeIconBg: 'bg-blue-500 text-white',
-    activeTitleColor: 'text-blue-950 dark:text-blue-100',
-    activeSummaryColor: 'text-blue-800/80 dark:text-blue-200/70',
-    activeBorder: 'border-blue-500/80 ring-1 ring-blue-500/30',
-    badgeBg: 'bg-blue-500',
-    source: t('addressMode.landmarkSource'),
-    interpolation: t('addressMode.landmarkInterp'),
-    coverage: t('addressMode.landmarkCoverage', { countries: poolStats.landmarkCountriesCount, count: poolStats.landmarkCount }),
-    target: t('addressMode.landmarkTarget'),
-    noMatch: t('addressMode.landmarkNoMatch')
-  },
-  {
     mode: 'derivation' as AddressMode,
     icon: Route,
     title: t('addressMode.derivationShort'),
@@ -379,6 +355,30 @@ const modeComparisonItems = computed(() => [
     coverage: t('addressMode.residentialCoverage', { countries: poolStats.residentialCountriesCount, count: poolStats.residentialCount }),
     target: t('addressMode.residentialTarget'),
     noMatch: t('addressMode.residentialNoMatch')
+  },
+  {
+    mode: 'landmark' as AddressMode,
+    icon: Building2,
+    title: t('addressMode.landmarkShort'),
+    shortSummary: t('addressMode.landmarkCompactDesc'),
+    globalCoverage: t('addressMode.landmarkGlobalCoverage', {
+      countries: poolStats.landmarkCountriesCount,
+      total: poolStats.totalCountries,
+      count: poolStats.landmarkCount
+    }),
+    titleColor: 'text-blue-600 dark:text-blue-400',
+    activeCardClass: 'cursor-pointer bg-blue-50/70 dark:bg-blue-950/40 border-blue-500/80 shadow-xs ring-1 ring-blue-500/30',
+    idleCardClass: 'cursor-pointer bg-slate-50/60 dark:bg-slate-800/40 border-slate-200/80 dark:border-slate-800 hover:border-blue-300 dark:hover:border-blue-700',
+    activeIconBg: 'bg-blue-500 text-white',
+    activeTitleColor: 'text-blue-950 dark:text-blue-100',
+    activeSummaryColor: 'text-blue-800/80 dark:text-blue-200/70',
+    activeBorder: 'border-blue-500/80 ring-1 ring-blue-500/30',
+    badgeBg: 'bg-blue-500',
+    source: t('addressMode.landmarkSource'),
+    interpolation: t('addressMode.landmarkInterp'),
+    coverage: t('addressMode.landmarkCoverage', { countries: poolStats.landmarkCountriesCount, count: poolStats.landmarkCount }),
+    target: t('addressMode.landmarkTarget'),
+    noMatch: t('addressMode.landmarkNoMatch')
   },
   {
     mode: 'sourced' as AddressMode,

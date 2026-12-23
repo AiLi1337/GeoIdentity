@@ -57,18 +57,6 @@
             <div class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl">
               <button
                 type="button"
-                @click="selectedMode = 'landmark'"
-                :class="[
-                  'px-2.5 py-1 text-xs font-semibold rounded-lg transition-all cursor-pointer flex items-center gap-1',
-                  selectedMode === 'landmark'
-                    ? 'bg-blue-500 text-white shadow-xs'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                ]"
-              >
-                <span>🏢 {{ t('addressMode.landmarkShort') }}</span>
-              </button>
-              <button
-                type="button"
                 @click="selectedMode = 'derivation'"
                 :class="[
                   'px-2.5 py-1 text-xs font-semibold rounded-lg transition-all cursor-pointer flex items-center gap-1',
@@ -90,6 +78,18 @@
                 ]"
               >
                 <span>🏡 {{ t('addressMode.residentialShort') }}</span>
+              </button>
+              <button
+                type="button"
+                @click="selectedMode = 'landmark'"
+                :class="[
+                  'px-2.5 py-1 text-xs font-semibold rounded-lg transition-all cursor-pointer flex items-center gap-1',
+                  selectedMode === 'landmark'
+                    ? 'bg-blue-500 text-white shadow-xs'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                ]"
+              >
+                <span>🏢 {{ t('addressMode.landmarkShort') }}</span>
               </button>
               <button type="button" @click="selectedMode = 'sourced'"
                 class="px-2.5 py-1 text-xs font-semibold rounded-lg transition-all cursor-pointer"
